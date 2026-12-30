@@ -1,0 +1,3 @@
+:HL["/kiyida/_next/static/css/8690464749c43ff2.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"tCHsEY6HXeaiv4j6RAgHd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
